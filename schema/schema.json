@@ -1,0 +1,46 @@
+{
+  "@context":"https://schema.org",
+  "@graph":[
+
+    {
+      "@type":"Organization",
+      "name":"May Shoes",
+      "url":"https://mayshoes.vercel.app",
+      "logo":"https://mayshoes.vercel.app/logo.png"
+    },
+
+    {
+      "@type":"WebSite",
+      "name":"May Shoes Store",
+      "url":"https://mayshoes.vercel.app"
+    },
+
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+
+        {
+          "@type":"Question",
+          "name":"How can I place an order?",
+
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"Select your favorite shoes and add them to cart."
+          }
+        },
+
+        {
+          "@type":"Question",
+          "name":"Do you ship worldwide?",
+
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"Yes, we support worldwide shipping."
+          }
+        }
+
+      ]
+    }
+
+  ]
+}
